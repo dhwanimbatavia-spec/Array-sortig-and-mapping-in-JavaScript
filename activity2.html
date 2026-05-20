@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Activity 2</title>
+    </head>
+
+    <body>
+        <p>Multiply every element in the array by 10</p>
+        <p id="p"></p>
+        <script>
+            var numbers = [67, 69, 34, 65, 76, 12, 13];
+
+            function myFunction(a) {
+                return a * 10;
+            }
+            var newarray = numbers.map(myFunction);
+            document.getElementById("p").innerHTML = newarray;
+        </script>
+    </body>
+</html>
